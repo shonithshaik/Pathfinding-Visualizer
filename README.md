@@ -2,7 +2,7 @@
 
 A web-based tool to visualize how various graph search algorithms work. This project demonstrates how the pathfinding algorithms explore a grid, handle obstacles, and determine the shortest path between two points.
 
-**You can access the project here: ()**
+**You can access the project here: (https://shonithshaik.github.io/Pathfinding-Visualizer/)**
 
 ---
 
@@ -32,6 +32,8 @@ Some of the algorithms implemented are:
 **Breath-first Search** (unweighted): a great algorithm; guarantees the shortest path
 
 **Depth-first Search** (unweighted): a very bad algorithm for pathfinding; does not guarantee the shortest path
+
+
 
 On top of the pathfinding algorithms listed above, I implemented a **Recursive Division** Maze Generation algorithm.
 
